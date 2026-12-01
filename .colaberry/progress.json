@@ -3,13 +3,13 @@
   "project": "Admissions & Applicant Experience",
   "totals": {
     "stories_total": 66,
-    "stories_verified": 10,
-    "stories_submitted": 1,
+    "stories_verified": 11,
+    "stories_submitted": 0,
     "stories_in_progress": 55,
     "stories_not_started": 0,
     "criteria_total": 93,
-    "criteria_passed": 31,
-    "points_awarded": 148
+    "criteria_passed": 32,
+    "points_awarded": 160
   },
   "stories": [
     {
@@ -1364,17 +1364,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "submitted",
-        "criteria_passed": 2,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
+        "verified_at": "2026-12-01T21:09:23.412Z",
         "commit_sha": "5a970b9ca95286b1f6abcc7ba3c57675ae06595d",
         "commit_url": "https://github.com/Kalkidan2129/admissions/commit/5a970b9ca95286b1f6abcc7ba3c57675ae06595d",
         "commit_at": "2026-11-26T05:08:27Z",
-        "points_awarded": null,
-        "outstanding": [
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ]
+        "points_awarded": 12,
+        "outstanding": []
       }
     },
     {

@@ -1942,9 +1942,9 @@
     "summary": {
       "stories": 66,
       "checked": 66,
-      "verified": 10,
+      "verified": 11,
       "awaiting_criteria": 55,
-      "outstanding_criteria": 62
+      "outstanding_criteria": 61
     },
     "stories": [
       {
@@ -2650,7 +2650,7 @@
       {
         "story_id": "admissions.CAP.page_event_admissions_enrichment.L0-ASK-FOR-A-SCREEN",
         "title": "Visitor page-event admissions enrichment · 0.3 · waiting on the platform",
-        "status": "not_started",
+        "status": "in_progress",
         "verification_state": "in_progress",
         "verified": false,
         "criteria_passed": 0,
@@ -2688,7 +2688,7 @@
       {
         "story_id": "admissions.CAP.page_event_admissions_enrichment.L0-SCOPE-SHEET",
         "title": "Visitor page-event admissions enrichment · 0.2 · write the scope sheet",
-        "status": "not_started",
+        "status": "in_progress",
         "verification_state": "in_progress",
         "verified": false,
         "criteria_passed": 0,
@@ -2731,23 +2731,19 @@
       {
         "story_id": "admissions.CAP.page_event_admissions_enrichment.L3-TOOL-REQUEST",
         "title": "Visitor page-event admissions enrichment · 3 · request the tool",
-        "status": "not_started",
-        "verification_state": "submitted",
-        "verified": false,
-        "criteria_passed": 2,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "2 of 3 acceptance criteria are marked as passing. Outstanding: A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ],
-        "outstanding": [
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ],
+        "reasons": [],
+        "outstanding": [],
         "commit_sha": "5a970b9ca95286b1f6abcc7ba3c57675ae06595d"
       },
       {
         "story_id": "admissions.CAP.page_event_admissions_enrichment.L4-AGENT-WATCHED",
         "title": "Visitor page-event admissions enrichment · 4 · agent does it, watched",
-        "status": "not_started",
+        "status": "in_progress",
         "verification_state": "in_progress",
         "verified": false,
         "criteria_passed": 0,
@@ -3023,18 +3019,71 @@
   },
   "candidates": {
     "known": true,
-    "reason": "No candidates have been put on the list yet for admissions. An empty list means nobody has proposed anything, not that nothing qualifies.",
+    "reason": "4 candidates across 1 domain you own.",
     "scoped_to_domains": [
       "admissions"
     ],
     "summary": {
-      "candidates": 0,
-      "yours_to_move": 0,
+      "candidates": 4,
+      "yours_to_move": 4,
       "waiting_on_the_owner": 0,
       "finished": 0,
       "cleared_the_gate": 0
     },
-    "candidates": []
+    "candidates": [
+      {
+        "id": "40a2fa60-5b81-411a-a6ec-b4f78d30e4fc",
+        "domain_key": "admissions",
+        "title": "Admissions conversation memory summarization",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Admissions conversation memory summarization\" past the front door and record what the app already does about it, in artifacts/capability/admissions-conversation-memory-summarization/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/admissions-conversation-memory-summarization/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "4357862c-1482-4019-9e2c-086ebf921473",
+        "domain_key": "admissions",
+        "title": "Cross-session conversation continuity",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Cross-session conversation continuity\" past the front door and record what the app already does about it, in artifacts/capability/cross-session-conversation-continuity/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/cross-session-conversation-continuity/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "bd9e4075-75d2-4106-ae42-71ff767f29a1",
+        "domain_key": "admissions",
+        "title": "Proactive chat eligibility marking",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Proactive chat eligibility marking\" past the front door and record what the app already does about it, in artifacts/capability/proactive-chat-eligibility-marking/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/proactive-chat-eligibility-marking/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "aed1c152-9057-425b-8d02-0a028069a1db",
+        "domain_key": "admissions",
+        "title": "Prospective-applicant intent scoring",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Prospective-applicant intent scoring\" past the front door and record what the app already does about it, in artifacts/capability/prospective-applicant-intent-scoring/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/prospective-applicant-intent-scoring/00-chosen.md",
+        "proven_by_hand_at": null
+      }
+    ]
   },
   "owed_by_product": {
     "known": true,
