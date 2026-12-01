@@ -1353,7 +1353,7 @@
         },
         {
           "text": "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not.",
-          "passed": false
+          "passed": true
         }
       ],
       "files_touched": [

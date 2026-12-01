@@ -69,9 +69,9 @@
   .side.tool { border-color: var(--blue-border); background: var(--blue-bg); }
   .side.person { border-color: var(--green-border); background: var(--green-bg); }
   .side ul { margin: 0; padding-left: 15px; }
-  .wait { margin: 10px 0; padding: 10px 12px; border: 2px solid var(--amber-border); background: var(--amber-bg); border-radius: 6px; break-inside: avoid; }
-  .wait b { color: var(--amber); }
-  .wait p { margin: 3px 0; }
+  .approved { margin: 10px 0; padding: 10px 12px; border: 2px solid var(--green-border); background: var(--green-bg); border-radius: 6px; break-inside: avoid; }
+  .approved b { color: var(--green); }
+  .approved p { margin: 3px 0; }
   @media (max-width: 640px) { .split { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -81,18 +81,18 @@
   <p class="sub">admissions.CAP.page_event_admissions_enrichment.L3-TOOL-REQUEST</p>
   <div class="chips">
     <span class="chip green">Filed</span>
-    <span class="chip amber">Waiting on a decision</span>
+    <span class="chip green">Approved</span>
   </div>
 
   <div class="header-box">
     <div><span>Filed</span><b>25 Nov 2026</b><small>7:13 PM CST</small></div>
     <div><span>Filed by</span><b>Myself</b><small>The builder for this domain</small></div>
     <div><span>Where</span><b>Change Requests</b><small>Admin portal, tool request</small></div>
-    <div><span>Status</span><b>Submitted</b><small>Decided by nobody yet</small></div>
+    <div><span>Status</span><b>Approved</b><small>By Ali, 1 Dec 2026</small><small>5:58 AM CST</small></div>
   </div>
 
   <h2 style="margin-top:10px">How this request came about</h2>
-  <div class="diagram" role="img" aria-label="Step 1 run log and step 2 named gap both feed the tool request, which goes to Taiwo Oludimimu or an admin for a decision. The decision has not been made yet.">
+  <div class="diagram" role="img" aria-label="Step 1 run log and step 2 named gap both feed the tool request, which went to Taiwo Oludimimu or an admin for a decision. Ali approved it on 1 December 2026 at 5:58 AM CST.">
     <svg viewBox="0 0 640 132" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
       <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
       <g font-size="11">
@@ -113,15 +113,15 @@
         <text x="252" y="51" font-weight="700" fill="#166534">Step 3: tool request</text>
         <text x="252" y="67" fill="#14532d">Filed 25 Nov 2026, 7:13 PM CST</text>
         <text x="252" y="83" fill="#14532d">admissions_visitor_signals_reader</text>
-        <text x="252" y="96" fill="#14532d" font-size="10">Status: submitted</text>
+        <text x="252" y="96" fill="#14532d" font-size="10">Status: approved</text>
 
-        <line x1="420" y1="66" x2="456" y2="66" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a)"/>
+        <line x1="420" y1="66" x2="456" y2="66" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
 
-        <rect x="460" y="30" width="174" height="72" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="5 3"/>
-        <text x="472" y="51" font-weight="700" fill="#92400e">Decision</text>
-        <text x="472" y="67" fill="#78350f">Taiwo Oludimimu or an admin</text>
-        <text x="472" y="83" fill="#78350f">Not the builder</text>
-        <text x="472" y="96" fill="#78350f" font-size="10">Not made yet</text>
+        <rect x="460" y="30" width="174" height="72" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+        <text x="472" y="51" font-weight="700" fill="#166534">Decision: approved</text>
+        <text x="472" y="67" fill="#14532d">By Ali, not the builder</text>
+        <text x="472" y="83" fill="#14532d">1 Dec 2026, 5:58 AM CST</text>
+        <text x="472" y="96" fill="#14532d" font-size="10">No decline reason</text>
       </g>
     </svg>
   </div>
@@ -193,9 +193,10 @@
     </tbody>
   </table>
 
-  <div class="wait">
-    <p><b>Waiting on a decision.</b></p>
-    <p>The request is filed and its status is submitted. Taiwo Oludimimu or an admin decides it; the builder cannot decide their own. A decline counts as a decision. Filing it grants nothing: no tool is given to the agent until a decision says so.</p>
+  <div class="approved">
+    <p><b>Approved by Ali on 1 December 2026, 5:58 AM CST.</b></p>
+    <p>The decision was made by someone other than the builder and is shown in my Command Center governance panel: status approved, decided by Ali, no decline reason.</p>
+    <p>Approval records the decision; it does not build or grant the tool. Step 4 starts when the tool exists.</p>
   </div>
 
   <p class="foot">Recorded from the request as filed on the admin Change Requests page and as listed in my Command Center governance panel. No emails, ids or business figures appear in this record. The step 1 run log is <code>docs/capabilities/page-event/L1/l1-by-hand-run-log.pdf</code>; the step 2 record is <code>docs/capabilities/page-event/L2/l2-in-the-app-record.pdf</code>.</p>
