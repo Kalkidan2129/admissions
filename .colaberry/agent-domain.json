@@ -1928,9 +1928,9 @@
         "id": "caa93019-39d3-4a4a-ab63-4ecdfa17eec4",
         "kind": "tool",
         "title": "Read-only lookup of one visitor's recent page events and saved interest tags for the admissions agent",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-11-26T01:13:12.256Z",
-        "approved_at": null,
+        "approved_at": "2026-12-01T11:58:09.926Z",
         "declined_reason": null
       }
     ],
