@@ -1932,6 +1932,15 @@
         "requested_at": "2026-11-26T01:13:12.256Z",
         "approved_at": "2026-12-01T11:58:09.926Z",
         "declined_reason": null
+      },
+      {
+        "id": "f9231a59-448f-4d8f-92a7-f1ef7b6d6473",
+        "kind": "report",
+        "title": "Problem report: TEST AO11.4: live check of report to change request (withdrawn by Claude Code)",
+        "status": "withdrawn",
+        "requested_at": "2026-12-03T19:30:23.728Z",
+        "approved_at": null,
+        "declined_reason": null
       }
     ],
     "pending": 0
