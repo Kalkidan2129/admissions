@@ -19,13 +19,15 @@
     "exists": true,
     "agent_id": "b167093d-78ab-40e8-9df4-d7ecea863b43",
     "display_name": null,
-    "enabled": false,
+    "enabled": true,
     "autonomy_level": "observe",
     "autonomy_level_set_at": "2026-10-18T16:08:12.405Z",
     "autonomy_level_source": "auto",
     "autonomy_level_set_by": null,
-    "tools_granted": [],
-    "tools_granted_count": 0
+    "tools_granted": [
+      "admissions_visitor_signals_reader"
+    ],
+    "tools_granted_count": 1
   },
   "capabilities": [
     {
