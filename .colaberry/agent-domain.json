@@ -1927,6 +1927,33 @@
         "declined_reason": null
       },
       {
+        "id": "216b253f-52b8-40ed-9738-36c49eb6ccbf",
+        "kind": "change",
+        "title": "Task 3: check whether one person registered but has not paid",
+        "status": "approved",
+        "requested_at": "2026-12-15T15:55:15.907Z",
+        "approved_at": "2026-12-15T17:48:46.074Z",
+        "declined_reason": null
+      },
+      {
+        "id": "2cabdb6d-9696-48fc-a633-328a2ca49eef",
+        "kind": "change",
+        "title": "Task 2: check whether one student is active on payment or defaulted, and for how many days",
+        "status": "submitted",
+        "requested_at": "2026-12-15T15:54:19.942Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
+        "id": "7eb751f7-9b56-4118-86dc-ae393b9c92b8",
+        "kind": "change",
+        "title": "Task 1: check whether one enrolled student has been inactive for more than 5 days",
+        "status": "submitted",
+        "requested_at": "2026-12-15T15:38:06.800Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
         "id": "caa93019-39d3-4a4a-ab63-4ecdfa17eec4",
         "kind": "tool",
         "title": "Read-only lookup of one visitor's recent page events and saved interest tags for the admissions agent",
