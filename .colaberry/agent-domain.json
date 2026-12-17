@@ -1939,9 +1939,9 @@
         "id": "2cabdb6d-9696-48fc-a633-328a2ca49eef",
         "kind": "change",
         "title": "Task 2: check whether one student is active on payment or defaulted, and for how many days",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-15T15:54:19.942Z",
-        "approved_at": null,
+        "approved_at": "2026-12-17T13:03:46.907Z",
         "declined_reason": null
       },
       {
@@ -1957,9 +1957,9 @@
         "id": "a7cc9323-796d-402a-90ce-de47bd556872",
         "kind": "change",
         "title": "Urgent: list of registered Open House leads on the Admissions dashboard",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-16T18:01:46.335Z",
-        "approved_at": null,
+        "approved_at": "2026-12-17T14:05:56.333Z",
         "declined_reason": null
       },
       {
